@@ -11,6 +11,9 @@ Route::get('/dashboard', function () {
 Route::get('/login', [LoginController::class, 'index'])->name('login');
 Route::post('/login', [LoginController::class, 'authenticate'])->name('login.post');
 Route::get('/dashboard', [DashboardController::class, 'index']);
+Route::get('/', function () {
+    return view('portofolio');
+});
 Route::get('/abouts', function () {
     return view('abouts');
 });
